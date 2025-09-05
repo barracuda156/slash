@@ -9,6 +9,11 @@
 #include <sstream>
 #include "../help_helper.h"
 
+#ifdef __APPLE__
+#define st_atim st_atimespec
+#define st_mtim st_mtimespec
+#endif
+
 class Move {
   private:
     int clear_history() {
