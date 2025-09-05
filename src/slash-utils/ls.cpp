@@ -8,6 +8,7 @@
 #include <unistd.h>
 #include <fcntl.h>
 #include <dirent.h>
+#include <limits.h> // PATH_MAX
 #include <sys/stat.h>
 #include <csignal>
 

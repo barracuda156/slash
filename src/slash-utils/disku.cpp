@@ -6,6 +6,7 @@
 #include <vector>
 #include <string>
 #include <sys/statvfs.h>
+#include <limits.h> // PATH_MAX
 
 #include "../abstractions/info.h"
 #include "../abstractions/iofuncs.h"
